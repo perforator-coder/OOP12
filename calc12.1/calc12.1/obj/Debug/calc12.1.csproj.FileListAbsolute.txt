@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\bin\Debug\calc12.1.exe.config
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\bin\Debug\calc12.1.exe
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\bin\Debug\calc12.1.pdb
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\obj\Debug\calc12.1.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\obj\Debug\calc12.1.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\obj\Debug\calc12.1.exe
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\obj\Debug\calc12.1.pdb
+C:\Users\Арбуз\source\repos\calc12.1\calc12.1\obj\Debug\calc12.1.exe.config

@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\bin\Debug\programConfig12.2.exe.config
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\bin\Debug\programConfig12.2.exe
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\bin\Debug\programConfig12.2.pdb
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\obj\Debug\programConfig12.2.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\obj\Debug\programConfig12.2.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\obj\Debug\programConfig12.2.exe
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\obj\Debug\programConfig12.2.pdb
+C:\Users\Арбуз\source\repos\programConfig12.2\programConfig12.2\obj\Debug\programConfig12.2.exe.config

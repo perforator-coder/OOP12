@@ -1,0 +1,16 @@
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\bin\Debug\Settings12.5.exe.config
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\bin\Debug\Settings12.5.exe
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\bin\Debug\Settings12.5.pdb
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\obj\Debug\Settings12.5.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\obj\Debug\Settings12.5.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\obj\Debug\Settings12.5.exe
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\obj\Debug\Settings12.5.pdb
+C:\Users\Арбуз\source\repos\Settings12.5\Settings12.5\obj\Debug\Settings12.5.exe.config
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\bin\Debug\Settings12.5.exe.config
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\bin\Debug\Settings12.5.exe
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\bin\Debug\Settings12.5.pdb
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\obj\Debug\Settings12.5.csproj.AssemblyReference.cache
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\obj\Debug\Settings12.5.exe.config
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\obj\Debug\Settings12.5.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\obj\Debug\Settings12.5.exe
+C:\Users\Арбуз\Desktop\Settings12.5\Settings12.5\obj\Debug\Settings12.5.pdb

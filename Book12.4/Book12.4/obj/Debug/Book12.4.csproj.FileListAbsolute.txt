@@ -1,0 +1,8 @@
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\bin\Debug\Book12.4.exe.config
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\bin\Debug\Book12.4.exe
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\bin\Debug\Book12.4.pdb
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\obj\Debug\Book12.4.csproj.AssemblyReference.cache
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\obj\Debug\Book12.4.csproj.CoreCompileInputs.cache
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\obj\Debug\Book12.4.exe
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\obj\Debug\Book12.4.pdb
+C:\Users\Арбуз\source\repos\Book12.4\Book12.4\obj\Debug\Book12.4.exe.config
